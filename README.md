@@ -1,4 +1,5 @@
-PC Inspector Pro is a diagnostic and inspection tool designed to evaluate the condition of used or new PCs and laptops before purchase. Developed by Dr. Saad (version 1.0, 32-bit), the software performs a comprehensive hardware assessment and assigns a score from 0 to 100, along with generating a printable report.
+PC Inspector Pro is a diagnostic and inspection tool designed to evaluate the condition of used or new PCs and laptops before purchase. 
+Developed by Dr. Saad (version 1.0), the software performs a comprehensive hardware assessment and assigns a score from 0 to 100, along with generating a printable report.
 
 Key Features:
 Full Auto Scan — Runs an automated diagnostic of all major hardware components
@@ -16,8 +17,11 @@ Click "Guided Wizard" for an automated step-by-step scan
 Walk through each tab using the "Next Step" button
 Review the final score and verdict
 Generate and print a detailed inspection report
-ملخص البرنامج بالعربية
-PC Inspector Pro هو أداة تشخيص وفحص مصممة لتقييم حالة أجهزة الكمبيوتر المحمولة والمكتبية المستعملة أو الجديدة قبل شرائها. من تطوير د. سعد (الإصدار 1.0، 32 بت)، يقوم البرنامج بإجراء فحص شامل لأجهزة الكمبيوتر ويعطي درجة من 0 إلى 100، بالإضافة إلى إنشاء تقرير قابل للطباعة.
+
+PC Inspector Pro
+هو أداة تشخيص وفحص مصممة لتقييم حالة أجهزة الكمبيوتر المحمولة والمكتبية المستعملة أو الجديدة قبل شرائها. من تطوير
+د. سعد (الإصدار 1.0)،
+يقوم البرنامج بإجراء فحص شامل لأجهزة الكمبيوتر ويعطي درجة من 0 إلى 100، بالإضافة إلى إنشاء تقرير قابل للطباعة.
 
 المميزات الرئيسية:
 فحص تلقائي كامل — تشغيل فحص تلقائي لجميع مكونات الجهاز
